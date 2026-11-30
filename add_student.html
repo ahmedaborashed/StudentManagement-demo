@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add / Edit Student · Student Management</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+  <div class="brand"><div class="mark"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg></div><div><b>Student Management</b><span>Delta Academy · 2026</span></div></div>
+  <div class="nav-label">Workspace</div>
+  <nav class="nav">
+<a href="index.html"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><span>Dashboard</span></a>
+<a href="add_student.html" class="active"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6z"/></svg><span>Add / Edit Student</span></a>
+<a href="attendance.html"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg><span>Attendance</span></a>
+<a href="grades.html"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M5 20V10h3v10H5zm5.5 0V4h3v16h-3zM16 20v-7h3v7h-3z"/></svg><span>Grades</span></a>
+<a href="groups.html"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M16 11a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm-8 0a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm8 2c-2.7 0-8 1.3-8 4v3h16v-3c0-2.7-5.3-4-8-4zM8 13c-2.3 0-6 1.1-6 3.3V20h6v-3c0-1.4.8-2.6 2.1-3.5A9.7 9.7 0 0 0 8 13z"/></svg><span>Groups</span></a>
+<a href="reports.html"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M6 2h8l4 4v16H6zM13 3.5V7h3.5z"/></svg><span>Reports</span></a>
+<a href="settings.html"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm9 4-2.1-.6-.6-1.5 1.1-1.9-1.9-1.9-1.9 1.1-1.5-.6L12 3l-2.1.6-.6 1.5-1.9-1.1L5.5 5.9l1.1 1.9-.6 1.5L3 12l.6 2.1 1.5.6-1.1 1.9 1.9 1.9 1.9-1.1 1.5.6L12 21l2.1-.6.6-1.5 1.9 1.1 1.9-1.9-1.1-1.9.6-1.5z"/></svg><span>Settings</span></a>
+  </nav>
+  <div class="side-foot"><div class="av">AM</div><div><b>Ahmed Mahmoud</b><span>Administrator</span></div></div>
+</aside>
+<div class="main">
+<header class="topbar">
+  <div><div class="crumbs">Dashboard / <b>Students</b></div><h1 class="page-title">Add / Edit Student</h1></div>
+  <div class="search"><svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M10 4a6 6 0 1 0 3.5 10.9l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg><input placeholder="Search students, groups, IDs..."></div>
+  <span class="chip dot">Fall Term</span>
+  
+  <div class="avatar">AM</div>
+</header>
+<main class="content">
+
+<div class="grid-2">
+  <div class="card">
+    <div class="card-h"><div><h3>Student details</h3><p>Add a new student or update an existing record</p></div><span class="pill p-info">Step 1 of 1</span></div>
+    <div class="card-b">
+      <div class="form-grid">
+        <div class="field"><label>Full name</label><input placeholder="e.g. Ahmed Mahmoud"></div>
+        <div class="field"><label>Student ID</label><input placeholder="2026-007"></div>
+        <div class="field"><label>Grade</label><select><option>Grade 12</option><option>Grade 11</option><option>Grade 10</option></select></div>
+        <div class="field"><label>Group</label><select><option>G-1</option><option>G-2</option><option>G-3</option></select></div>
+        <div class="field"><label>Student phone</label><input placeholder="+20 1X XXX XXXX"></div>
+        <div class="field"><label>Parent phone</label><input placeholder="+20 1X XXX XXXX"></div>
+        <div class="field full"><label>Notes</label><textarea rows="3" placeholder="Optional notes about the student"></textarea></div>
+      </div>
+      <div style="display:flex;gap:10px;margin-top:20px"><a class="btn primary" href="#"><svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg> Save student</a><a class="btn ghost" href="index.html">Cancel</a></div>
+    </div>
+  </div>
+  <div class="rail">
+    <div class="card">
+      <div class="card-h"><div><h3>QR check-in code</h3><p>Generated after saving</p></div></div>
+      <div class="card-b" style="text-align:center">
+        <div style="width:150px;height:150px;margin:0 auto;border:1px solid var(--line);border-radius:14px;display:flex;align-items:center;justify-content:center;color:#94a3b8"><svg viewBox="0 0 24 24" fill="currentColor" width="96" height="96"><path d="M3 3h8v8H3zm2 2v4h4V5zM13 3h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zM13 13h3v3h-3zm5 0h3v3h-3zm-5 5h3v3h-3zm5 0h3v3h-3z"/></svg></div>
+        <p class="section-note" style="margin-top:14px">The student scans this code at the gate to record attendance.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-h"><div><h3>Recently added</h3></div></div>
+      <div class="card-b"><div class="tl">
+        <div class="item"><div class="dot g"></div><div><b>Salma Ashraf</b><span>G-3 · added 08:12</span></div></div>
+        <div class="item"><div class="dot"></div><div><b>Nour Hassan</b><span>G-2 · added yesterday</span></div></div>
+        <div class="item"><div class="dot"></div><div><b>Omar Khaled</b><span>G-3 · added 27 Nov</span></div></div>
+      </div></div>
+    </div>
+  </div>
+</div>
+
+</main>
+<footer class="page-foot"><span>Student Management System · HTML + CSS</span><span>Fall 2026 · v2.0</span></footer>
+</div>
+</div>
+<div style="height:64px"></div><div style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(9,12,20,.94);display:flex;align-items:center;gap:4px;padding:8px 12px;overflow-x:auto;font:12.5px/1.2 Arial,sans-serif;box-shadow:0 -6px 20px rgba(0,0,0,.25)"><span style="color:#94a3b8;padding:0 10px 0 4px;white-space:nowrap">ديمو · تصميم فقط</span><a href="index.html" style="color:#c7d2ef;text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap">Dashboard</a><a href="add_student.html" style="color:#c7d2ef;text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap">Add student</a><a href="attendance.html" style="color:#c7d2ef;text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap">Attendance</a><a href="grades.html" style="color:#c7d2ef;text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap">Grades</a><a href="groups.html" style="color:#c7d2ef;text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap">Groups</a><a href="reports.html" style="color:#c7d2ef;text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap">Reports</a><a href="settings.html" style="color:#c7d2ef;text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap">Settings</a><a href="login.html" style="color:#c7d2ef;text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap">Login</a></div>
+</body>
+</html>
