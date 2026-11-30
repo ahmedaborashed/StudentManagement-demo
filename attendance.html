@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attendance · Student Management</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+  <div class="brand"><div class="mark"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg></div><div><b>Student Management</b><span>Delta Academy · 2026</span></div></div>
+  <div class="nav-label">Workspace</div>
+  <nav class="nav">
+<a href="index.html"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><span>Dashboard</span></a>
+<a href="add_student.html"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6z"/></svg><span>Add / Edit Student</span></a>
+<a href="attendance.html" class="active"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg><span>Attendance</span></a>
+<a href="grades.html"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M5 20V10h3v10H5zm5.5 0V4h3v16h-3zM16 20v-7h3v7h-3z"/></svg><span>Grades</span></a>
+<a href="groups.html"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M16 11a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm-8 0a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm8 2c-2.7 0-8 1.3-8 4v3h16v-3c0-2.7-5.3-4-8-4zM8 13c-2.3 0-6 1.1-6 3.3V20h6v-3c0-1.4.8-2.6 2.1-3.5A9.7 9.7 0 0 0 8 13z"/></svg><span>Groups</span></a>
+<a href="reports.html"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M6 2h8l4 4v16H6zM13 3.5V7h3.5z"/></svg><span>Reports</span></a>
+<a href="settings.html"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm9 4-2.1-.6-.6-1.5 1.1-1.9-1.9-1.9-1.9 1.1-1.5-.6L12 3l-2.1.6-.6 1.5-1.9-1.1L5.5 5.9l1.1 1.9-.6 1.5L3 12l.6 2.1 1.5.6-1.1 1.9 1.9 1.9 1.9-1.1 1.5.6L12 21l2.1-.6.6-1.5 1.9 1.1 1.9-1.9-1.1-1.9.6-1.5z"/></svg><span>Settings</span></a>
+  </nav>
+  <div class="side-foot"><div class="av">AM</div><div><b>Ahmed Mahmoud</b><span>Administrator</span></div></div>
+</aside>
+<div class="main">
+<header class="topbar">
+  <div><div class="crumbs">Dashboard / <b>Attendance</b></div><h1 class="page-title">Attendance</h1></div>
+  <div class="search"><svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M10 4a6 6 0 1 0 3.5 10.9l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg><input placeholder="Search students, groups, IDs..."></div>
+  <span class="chip dot">Fall Term</span>
+  
+  <div class="avatar">AM</div>
+</header>
+<main class="content">
+
+<div class="stat-row">
+  <div class="mini"><b>24 / 25</b><span>Present today</span></div>
+  <div class="mini"><b>1</b><span>Absent</span></div>
+  <div class="mini"><b>2</b><span>Late</span></div>
+  <div class="mini"><b>96%</b><span>Group G-1 rate</span></div>
+</div>
+<div class="card">
+  <div class="card-h"><div><h3>Attendance · Sunday 29 Nov</h3><p>Grade 12 · Group G-1 · 25 students</p></div>
+    <div style="display:flex;gap:8px"><span class="chip">QR check-in</span><span class="chip">Manual</span><a class="btn primary sm" href="#"><svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg> Save attendance</a></div></div>
+  <div class="card-b" style="padding-top:14px">
+    <table>
+      <thead><tr><th>Student</th><th>ID</th><th>Check-in</th><th>Status</th><th>Parent notified</th></tr></thead>
+      <tbody>
+        <tr><td><div class="who"><div class="av" style="background:linear-gradient(135deg,#6366f1,#8b5cf6)">AM</div><div><b>Ahmed Mahmoud</b><span>G-1</span></div></div></td><td>2026-001</td><td>08:22</td><td><span class="pill p-ok">Present</span></td><td><span class="pill p-info">—</span></td></tr>
+        <tr><td><div class="who"><div class="av" style="background:linear-gradient(135deg,#06b6d4,#3b82f6)">MA</div><div><b>Mariam Adel</b><span>G-1</span></div></div></td><td>2026-002</td><td>08:19</td><td><span class="pill p-ok">Present</span></td><td><span class="pill p-info">—</span></td></tr>
+        <tr><td><div class="who"><div class="av" style="background:linear-gradient(135deg,#f59e0b,#f97316)">YT</div><div><b>Youssef Tarek</b><span>G-1</span></div></div></td><td>2026-003</td><td>08:47</td><td><span class="pill p-warn">Late</span></td><td><span class="pill p-ok">Sent</span></td></tr>
+        <tr><td><div class="who"><div class="av" style="background:linear-gradient(135deg,#ef4444,#f43f5e)">OK</div><div><b>Omar Khaled</b><span>G-1</span></div></div></td><td>2026-005</td><td>—</td><td><span class="pill p-bad">Absent</span></td><td><span class="pill p-ok">Sent</span></td></tr>
+        <tr><td><div class="who"><div class="av" style="background:linear-gradient(135deg,#10b981,#22c55e)">NH</div><div><b>Nour Hassan</b><span>G-1</span></div></div></td><td>2026-004</td><td>08:25</td><td><span class="pill p-ok">Present</span></td><td><span class="pill p-info">—</span></td></tr>
+        <tr><td><div class="who"><div class="av" style="background:linear-gradient(135deg,#8b5cf6,#d946ef)">SA</div><div><b>Salma Ashraf</b><span>G-1</span></div></div></td><td>2026-006</td><td>08:31</td><td><span class="pill p-ok">Present</span></td><td><span class="pill p-info">—</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+<div class="card">
+  <div class="card-h"><div><h3>Weekly trend</h3><p>Group G-1 · last 7 days</p></div></div>
+  <div class="card-b"><div class="chart"><div class="bar-wrap"><div class="bar" style="height:88%"><span>88%</span></div><em>Sun</em></div><div class="bar-wrap"><div class="bar" style="height:92%"><span>92%</span></div><em>Mon</em></div><div class="bar-wrap"><div class="bar alt" style="height:96%"><span>96%</span></div><em>Tue</em></div><div class="bar-wrap"><div class="bar" style="height:90%"><span>90%</span></div><em>Wed</em></div><div class="bar-wrap"><div class="bar" style="height:94%"><span>94%</span></div><em>Thu</em></div><div class="bar-wrap"><div class="bar alt" style="height:86%"><span>86%</span></div><em>Fri</em></div><div class="bar-wrap"><div class="bar" style="height:96%"><span>96%</span></div><em>Sat</em></div></div></div>
+</div>
+
+</main>
+<footer class="page-foot"><span>Student Management System · HTML + CSS</span><span>Fall 2026 · v2.0</span></footer>
+</div>
+</div>
+<div style="height:64px"></div><div style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(9,12,20,.94);display:flex;align-items:center;gap:4px;padding:8px 12px;overflow-x:auto;font:12.5px/1.2 Arial,sans-serif;box-shadow:0 -6px 20px rgba(0,0,0,.25)"><span style="color:#94a3b8;padding:0 10px 0 4px;white-space:nowrap">ديمو · تصميم فقط</span><a href="index.html" style="color:#c7d2ef;text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap">Dashboard</a><a href="add_student.html" style="color:#c7d2ef;text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap">Add student</a><a href="attendance.html" style="color:#c7d2ef;text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap">Attendance</a><a href="grades.html" style="color:#c7d2ef;text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap">Grades</a><a href="groups.html" style="color:#c7d2ef;text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap">Groups</a><a href="reports.html" style="color:#c7d2ef;text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap">Reports</a><a href="settings.html" style="color:#c7d2ef;text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap">Settings</a><a href="login.html" style="color:#c7d2ef;text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap">Login</a></div>
+</body>
+</html>
