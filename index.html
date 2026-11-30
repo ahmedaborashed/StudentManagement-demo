@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Management System</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;background:#f5f7fb;color:#0f172a}
+  .shell{display:flex;min-height:100vh}
+  aside{width:250px;background:#0f172a;color:#e2e8f0;padding:22px 18px;display:flex;flex-direction:column;gap:6px}
+  aside h1{font-size:17px;margin:0 0 18px;letter-spacing:.3px}
+  aside a{color:#cbd5e1;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:14px}
+  aside a.active,aside a:hover{background:#1e293b;color:#fff}
+  main{flex:1;padding:26px 30px}
+  .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+  .top h2{margin:0;font-size:22px}
+  .pill{background:#e0e7ff;color:#3730a3;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px}
+  .stat{background:#fff;border:1px solid #e6eaf2;border-radius:12px;padding:16px 18px}
+  .stat b{display:block;font-size:26px;margin-bottom:4px}
+  .stat span{color:#64748b;font-size:13px}
+  .card{background:#fff;border:1px solid #e6eaf2;border-radius:12px;padding:18px}
+  .card h3{margin:0 0 14px;font-size:16px}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:left;padding:11px 10px;border-bottom:1px solid #eef1f7}
+  th{color:#64748b;font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.4px}
+  .tag{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:600}
+  .ok{background:#dcfce7;color:#15803d}
+  .warn{background:#fef3c7;color:#a16207}
+  .low{background:#fee2e2;color:#b91c1c}
+</style>
+</head>
+<body>
+<div class="shell">
+  <aside>
+    <h1>Student Management</h1>
+    <a class="active" href="#">Dashboard</a>
+    <a href="#">Add / Edit Student</a>
+    <a href="#">Attendance</a>
+    <a href="#">Grades</a>
+    <a href="#">Groups</a>
+    <a href="#">Reports</a>
+    <a href="#">Settings</a>
+  </aside>
+  <main>
+    <div class="top"><h2>Dashboard</h2><span class="pill">Fall 2026</span></div>
+    <div class="stats">
+      <div class="stat"><b>248</b><span>Students</span></div>
+      <div class="stat"><b>12</b><span>Groups</span></div>
+      <div class="stat"><b>94%</b><span>Attendance</span></div>
+      <div class="stat"><b>3</b><span>Pending reports</span></div>
+    </div>
+    <div class="card">
+      <h3>Students</h3>
+      <table>
+        <thead><tr><th>ID</th><th>Name</th><th>Group</th><th>Attendance</th><th>Average</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>2026-001</td><td>Ahmed Mahmoud</td><td>G-1</td><td>96%</td><td>88</td><td><span class="tag ok">Active</span></td></tr>
+          <tr><td>2026-002</td><td>Mariam Adel</td><td>G-1</td><td>92%</td><td>91</td><td><span class="tag ok">Active</span></td></tr>
+          <tr><td>2026-003</td><td>Youssef Tarek</td><td>G-2</td><td>78%</td><td>74</td><td><span class="tag warn">Follow up</span></td></tr>
+          <tr><td>2026-004</td><td>Nour Hassan</td><td>G-2</td><td>88%</td><td>83</td><td><span class="tag ok">Active</span></td></tr>
+          <tr><td>2026-005</td><td>Omar Khaled</td><td>G-3</td><td>61%</td><td>58</td><td><span class="tag low">At risk</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</div>
+<div style="position:fixed;left:12px;bottom:12px;z-index:9999;background:rgba(0,0,0,.55);color:#fff;font:12px/1.4 Arial,sans-serif;padding:6px 10px;border-radius:999px;letter-spacing:.3px;direction:ltr;">Demo preview · design only (HTML + CSS)</div>
+</body>
+</html>
